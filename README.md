@@ -29,7 +29,7 @@ An unofficial Nintendo 3DS and 2DS port of Orcs & Elves II, inspired by the Nint
 - new-thegrex-source – Symbian port.
 - PilotOfAsuka – Remastered project.
 - sweetpalma – PS Vita port.
-- Rodricell19, with assistance from ChatGPT – Nintendo 3DS adaptation and enhancements.
+- Rodricell19, with assistance from IA – Nintendo 3DS adaptation and enhancements.
 
 ## Development status
 
