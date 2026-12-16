@@ -33,7 +33,7 @@ An unofficial Nintendo 3DS and 2DS port of Orcs & Elves II, inspired by the Nint
 
 ## Development status
 
-Currently in beta. Full hardware compatibility and story completion have not yet been verified.
+Currently in beta. Full hardware compatibility (New 2DS XL) verified 100%. Story completion have not yet been verified.
 
 ## Disclaimer
 
