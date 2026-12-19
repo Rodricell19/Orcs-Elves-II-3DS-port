@@ -11,7 +11,6 @@ An unofficial Nintendo 3DS and 2DS port of Orcs & Elves II, inspired by the Nint
 - Interactive minimap.
 - Redesigned HUD and inventory menus.
 - Improved music and sound effects.
-- 30 FPS target and optional 24 FPS mode.
 - English and Spanish language support.
 - Performance improvements and bug fixes.
 
